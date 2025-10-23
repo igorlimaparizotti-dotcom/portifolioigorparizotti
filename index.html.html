@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Igor Parizotti — Portfólio / Currículo</title>
+  <meta name="description" content="Igor Parizotti — Estudante de Gestão em TI. Portfólio com experiência em atendimento, habilidades em programação, análise de dados, banco de dados, Excel avançado, Power BI e segurança da informação." />
+  <meta name="keywords" content="Tecnologia da Informação, TI, Python, Banco de Dados, Excel Avançado, Power BI, Inteligência Artificial, Segurança da Informação, Análise de Dados, Programação, Igor Parizotti" />
+  <link rel="canonical" href="https://curriculoigorlparizotti.netlify.app/" />
+  <style>
+    :root{
+      --bg:#ffffff; /* usa cores atuais do site: fundo claro */
+      --surface:#f7f8fb;
+      --text:#111217;
+      --muted:#6b7280;
+      --accent:#0b5fff; /* destaque sutil */
+      --card-radius:12px;
+      --max-w:960px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{background:var(--bg); color:var(--text); margin:0; padding:32px; -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--max-w); margin:0 auto}
+    header{display:flex; gap:16px; align-items:center; margin-bottom:20px}
+    .avatar{width:88px; height:88px; border-radius:10px; background:linear-gradient(135deg,var(--surface),#e9eef8); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--muted)}
+    h1{font-size:20px; margin:0}
+    .subtitle{color:var(--muted); font-size:14px}
+    .top-actions{margin-left:auto; display:flex; gap:8px}
+    .btn{background:transparent; border:1px solid #e6e9ef; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600}
+    .btn-primary{background:var(--accent); color:white; border:0}
+
+    main{display:grid; grid-template-columns: 1fr; gap:16px}
+    .card{background:var(--surface); padding:18px; border-radius:var(--card-radius); box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+
+    /* Tabs */
+    .tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px}
+    .tab-btn{background:transparent; border:0; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600; color:var(--muted)}
+    .tab-btn.active{background:white; color:var(--text); box-shadow:0 4px 12px rgba(2,6,23,0.06); border:1px solid #eef2ff}
+
+    .tab-content{padding-top:8px}
+    section h2{font-size:16px; margin:0 0 8px}
+    p{margin:0 0 10px}
+
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    .list{display:flex; flex-direction:column; gap:8px}
+    .skill{display:flex; justify-content:space-between; align-items:center; gap:12px}
+    .skill .name{font-weight:600}
+    .meta{color:var(--muted); font-size:13px}
+
+    footer{margin-top:24px; text-align:center; color:var(--muted); font-size:13px}
+
+    /* responsive */
+    @media (max-width:720px){
+      .two-col{grid-template-columns:1fr}
+      header{flex-direction:row}
+    }
+
+    /* small helper */
+    .tag{background:#eef2ff; color:var(--accent); padding:6px 8px; border-radius:999px; font-weight:700; font-size:12px}
+    a.link{color:var(--accent); text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">IP</div>
+      <div>
+        <h1>Igor Parizotti</h1>
+        <div class="subtitle">Estudante de Gestão em Tecnologia da Informação — Interessado em Programação, Análise de Dados e Segurança da Informação</div>
+      </div>
+
+      <div class="top-actions">
+        <a class="btn" href="mailto:igorparizotti@gmail.com">Contato</a>
+        <a class="btn" href="http://www.linkedin.com/in/igor-parizotti" target="_blank">LinkedIn</a>
+        <a class="btn btn-primary" href="#" id="downloadResume">Baixar CV</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+          <div style="max-width:70%">
+            <h2 style="margin-bottom:6px">Resumo profissional</h2>
+            <p class="meta">Estudante de Tecnologia da Informação com experiência em atendimento na área da saúde. Interesse por programação, análise de dados e banco de dados. Busco oportunidades para aplicar raciocínio analítico, organização e vontade de aprender em projetos de TI.</p>
+          </div>
+          <div style="text-align:right">
+            <div class="tag">Em busca de oportunidades — TI</div>
+            <div class="meta" style="margin-top:8px">Santo André, SP • +55 11 92062-9367</div>
+            <div style="margin-top:6px"><a class="link" href="mailto:igorparizotti@gmail.com">igorparizotti@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="tabs" role="tablist" aria-label="Seções do portfólio">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-target="about">Sobre Mim</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="experience">Experiência</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="education">Formação</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="courses">Cursos</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="skills">Habilidades</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="soft">Comportamentais</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-target="contact">Contato</button>
+        </div>
+
+        <div class="tab-content">
+          <section id="about" class="content-panel" role="tabpanel">
+            <h2>Sobre Mim</h2>
+            <p>Olá — eu sou o <strong>Igor Parizotti</strong>. Estou cursando <em>Gestão de Tecnologia da Informação</em> no Centro Universitário Fundação Santo André (2025–2026). Tenho experiência prática com sistemas internos no atendimento da área da saúde e forte interesse em programação (Python), análise de dados, bancos de dados e segurança da informação. Sou organizado, pró‑ativo e tenho facilidade para aprender ferramentas novas.</p>
+
+            <p><strong>Palavras-chave:</strong> Tecnologia da Informação, programação, Python, bancos de dados, análise de dados, Power BI, Excel avançado, inteligência artificial, segurança da informação.</p>
+          </section>
+
+          <section id="experience" class="content-panel" hidden>
+            <h2>Experiência Profissional</h2>
+            <div class="list">
+              <div>
+                <div style="display:flex; justify-content:space-between; align-items:center">
+                  <div>
+                    <strong>Operador de Atendimento — Grupo Fleury</strong>
+                    <div class="meta">Jan 2023 – Set 2025</div>
+                  </div>
+                </div>
+                <ul style="margin-top:8px">
+                  <li>Abertura e acompanhamento de exames via sistema interno;</li>
+                  <li>Apoio em atividades administrativas e organização do fluxo de atendimento;</li>
+                  <li>Cadastro, agendamento e resolução de ocorrências utilizando sistemas internos;</li>
+                  <li>Atendimento ao público com comunicação clara e empática, priorizando resolução rápida de problemas.</li>
+                </ul>
+              </div>
+            </div>
+
+            <h3 style="margin-top:12px">Projetos e atividades relevantes</h3>
+            <p class="meta">Atividades internas envolvendo automação de processos simples, melhoria do fluxo de atendimento e suporte à equipe — aplicando raciocínio lógico e organização.</p>
+          </section>
+
+          <section id="education" class="content-panel" hidden>
+            <h2>Formação</h2>
+            <div class="two-col">
+              <div>
+                <strong>Centro Universitário Fundação Santo André</strong>
+                <div class="meta">Gestão de Tecnologia da Informação — Jan 2025 a Dez 2026 (em curso)</div>
+              </div>
+              <div>
+                <strong>Dados de Contato</strong>
+                <div class="meta">Santo André, São Paulo</div>
+                <div style="margin-top:6px">LinkedIn: <a class="link" href="http://www.linkedin.com/in/igor-parizotti" target="_blank">/in/igor-parizotti</a></div>
+              </div>
+            </div>
+          </section>
+
+          <section id="courses" class="content-panel" hidden>
+            <h2>Cursos e Certificações</h2>
+            <ul>
+              <li>Lógica de Programação — Fundação Bradesco (2025)</li>
+              <li>Excel Avançado — Fundação Bradesco (2025)</li>
+              <li>Inteligência Artificial e o Novo Contexto da Cultura Digital — Fundação Bradesco (2025)</li>
+              <li>Banco de Dados — Fundação Bradesco (2025)</li>
+            </ul>
+          </section>
+
+          <section id="skills" class="content-panel" hidden>
+            <h2>Habilidades Técnicas</h2>
+            <div class="list">
+              <div class="skill"><span class="name">Python</span><span class="meta">Básico / em aprendizado</span></div>
+              <div class="skill"><span class="name">Banco de Dados</span><span class="meta">Modelagem e consultas</span></div>
+              <div class="skill"><span class="name">Excel Avançado</span><span class="meta">Análises e tabelas dinâmicas</span></div>
+              <div class="skill"><span class="name">Power BI</span><span class="meta">Dashboards e relatórios</span></div>
+              <div class="skill"><span class="name">Inteligência Artificial</span><span class="meta">Conhecimentos introdutórios</span></div>
+              <div class="skill"><span class="name">Lógica de Programação</span><span class="meta">Fundamentos</span></div>
+              <div class="skill"><span class="name">Segurança da Informação</span><span class="meta">Conceitos básicos</span></div>
+            </div>
+          </section>
+
+          <section id="soft" class="content-panel" hidden>
+            <h2>Habilidades Comportamentais</h2>
+            <ul>
+              <li>Atendimento ao cliente com comunicação clara e empática</li>
+              <li>Organização de processos e gestão de tempo</li>
+              <li>Trabalho em equipe e adaptabilidade</li>
+              <li>Resolução de problemas e proatividade</li>
+              <li>Aprendizado rápido e curiosidade técnica</li>
+            </ul>
+          </section>
+
+          <section id="contact" class="content-panel" hidden>
+            <h2>Contato</h2>
+            <p class="meta">Estou aberto a oportunidades na área de TI — estagiado, júnior ou projetos freelance.</p>
+            <ul>
+              <li>Email: <a class="link" href="mailto:igorparizotti@gmail.com">igorparizotti@gmail.com</a></li>
+              <li>Telefone/WhatsApp: <a class="link" href="tel:+5511920629367">+55 11 92062-9367</a></li>
+              <li>LinkedIn: <a class="link" href="http://www.linkedin.com/in/igor-parizotti" target="_blank">linkedin.com/in/igor-parizotti</a></li>
+              <li>Site/Portfólio: <a class="link" href="https://curriculoigorlparizotti.netlify.app/" target="_blank">curriculoigorlparizotti.netlify.app</a></li>
+            </ul>
+
+            <p style="margin-top:10px">Se quiser, disponibilizo também o currículo em PDF — envie uma mensagem por e‑mail ou WhatsApp e eu compartilho.</p>
+          </section>
+
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Dicas rápidas para SEO e palavras-chave</h2>
+        <ul>
+          <li>Use no &lt;meta name="keywords"&gt; termos como: <em>Tecnologia da Informação, Python, Banco de Dados, Excel Avançado, Power BI, Segurança da Informação</em>.</li>
+          <li>Coloque termos técnicos nas headings (h2/h3) — por exemplo: "Projetos em Python" ou "Relatórios com Power BI".</li>
+          <li>Mantenha o nome e cidade (Santo André) em texto visível para facilitar buscas locais.</li>
+        </ul>
+      </div>
+
+    </main>
+
+    <footer>
+      © Igor Parizotti — Desenvolvido com foco em clareza e conversão. Última atualização: 2025
+    </footer>
+  </div>
+
+  <script>
+    // Tabs interaction
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.content-panel');
+
+    function setActive(targetId){
+      tabs.forEach(t => {
+        const isTarget = t.dataset.target === targetId;
+        t.classList.toggle('active', isTarget);
+        t.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+      });
+      panels.forEach(p => {
+        p.hidden = p.id !== targetId;
+      });
+      // update URL hash without scrolling
+      history.replaceState(null, '', '#'+targetId);
+    }
+
+    tabs.forEach(t => {
+      t.addEventListener('click', ()=> setActive(t.dataset.target));
+    });
+
+    // Initialize from hash or default
+    const initial = location.hash ? location.hash.replace('#','') : 'about';
+    if(document.getElementById(initial)) setActive(initial); else setActive('about');
+
+    // Download resume - opens mail as fallback
+    document.getElementById('downloadResume').addEventListener('click', function(e){
+      e.preventDefault();
+      // If you host your PDF, replace the URL below with the public link to your CV PDF
+      const hostedPdf = '#';
+      if(hostedPdf === '#'){
+        // fallback: open mailto asking for CV
+        window.location.href = 'mailto:igorparizotti@gmail.com?subject=Pedido%20de%20Curriculo&body=Oi%20Igor%2C%20gostaria%20do%20seu%20curriculo%20em%20PDF.';
+      } else {
+        window.open(hostedPdf, '_blank');
+      }
+    });
+  </script>
+</body>
+</html>
